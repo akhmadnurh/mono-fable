@@ -1,0 +1,8 @@
+node_modules
+build
+.cache
+.react-router
+.env
+*.local
+app/generated
+.DS_Store
